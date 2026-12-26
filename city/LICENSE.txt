@@ -1,0 +1,4 @@
+kit.glb is cut down from "Downtown City MegaKit" (standard version) by Quaternius,
+CC0 1.0 Universal (public domain).
+https://quaternius.com
+https://creativecommons.org/publicdomain/zero/1.0/

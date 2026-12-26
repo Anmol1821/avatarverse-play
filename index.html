@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Avatarverse</title>
+    <script type="module" crossorigin src="./assets/index-DMg2pauh.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-Dl_DZoUm.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-v5NUm4xr.css">
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="hud">
+      <div id="fade"></div>
+      <div id="talk"></div>
+      <div id="aim" hidden></div>
+      <p id="score"></p>
+      <canvas id="map" width="520" height="360" aria-label="Map of the streets around you"></canvas>
+      <p id="place" role="status"></p>
+      <div id="power">
+        <strong id="state"></strong>
+        <span id="pips"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span id="speed"></span>
+        <span id="armed"></span>
+        <span id="events"></span>
+      </div>
+      <div id="wheel" hidden>
+        <p><b></b><span></span></p>
+      </div>
+      <div id="events-wheel" hidden></div>
+      <div id="duel" hidden>
+        <div><b>DEATHGOD</b><span><i id="duel-hero"></i></span></div>
+        <div><b>SKYGOD</b><span><i id="duel-strongman"></i></span></div>
+        <div><b>GRAVEWIND</b><span><i id="duel-speedster"></i></span></div>
+        <p></p>
+      </div>
+      <div id="danger" hidden><span></span><i></i></div>
+      <div id="hint"><span></span><progress max="1" value="0"></progress></div>
+      <div id="result" role="status" hidden>
+        <h1></h1>
+        <p></p>
+      </div>
+    </div>
+    <div id="start">
+      <h1>AVATARVERSE</h1>
+      <p id="loading">Loading the city…</p>
+      <div class="menu">
+        <button id="play" hidden>Start game</button>
+        <button id="pick" hidden>Avatar</button>
+        <button id="setup">Settings</button>
+        <button id="help">Controls</button>
+      </div>
+      <div id="avatar" hidden>
+        <h2>Choose your hero</h2>
+        <div class="heroes">
+          <button data-hero="deathgod"><strong>Deathgod</strong>The speedster: super speed, slow motion, wall running, lightning, tornadoes</button>
+          <button data-hero="skygod"><strong>Skygod</strong>The flying strongman: flight, super strength, heat vision, freeze breath, X-ray, super hearing, slow motion to 50x, speed to 1 km/s</button>
+        </div>
+        <button id="picked">Back</button>
+      </div>
+      <div id="settings" hidden>
+        <label>Time of day
+          <select id="time">
+            <option value="random">Auto</option>
+            <option value="morning">Morning</option>
+            <option value="day">Day</option>
+            <option value="evening">Evening</option>
+            <option value="night">Night</option>
+          </select>
+        </label>
+        <label>Weather
+          <select id="weather">
+            <option value="random">Auto</option>
+            <option value="clear">Sunny</option>
+            <option value="partly">Partly cloudy</option>
+            <option value="cloudy">Overcast</option>
+            <option value="rain">Rain</option>
+            <option value="storm">Storm</option>
+            <option value="fog">Fog</option>
+            <option value="snow">Snow</option>
+          </select>
+        </label>
+        <label>Sound
+          <select id="sound">
+            <option value="on">On</option>
+            <option value="off">Off</option>
+          </select>
+        </label>
+        <label>Hero's weight in a collision
+          <select id="weight">
+            <option value="real">Realistic (80 kg)</option>
+            <option value="cinematic">Cinematic (10 tonnes)</option>
+          </select>
+        </label>
+        <label>Graphics
+          <select id="graphics">
+            <option value="low">Low (fastest)</option>
+            <option value="medium">Medium</option>
+            <option value="high">High (soft shadows in corners)</option>
+          </select>
+        </label>
+        <label>Less motion
+          <select id="calm">
+            <option value="off">Off</option>
+            <option value="on">On (steady view)</option>
+          </select>
+        </label>
+        <label>First-person head bob
+          <select id="bob">
+            <option value="on">On</option>
+            <option value="off">Off</option>
+          </select>
+        </label>
+        <label>Water reflections
+          <select id="mirror">
+            <option value="on">On (near water)</option>
+            <option value="off">Off (faster)</option>
+          </select>
+        </label>
+        <button id="done">Back</button>
+      </div>
+      <div id="manual" hidden>
+        <dl>
+          <dt>W A S D</dt><dd>run</dd>
+          <dt>Shift + W</dt><dd>super speed</dd>
+          <dt>1 to 8</dt><dd>choose how fast super speed is (no Ctrl needed)</dd>
+          <dt>0 or Ctrl + 0</dt><dd>light speed: keeps building the longer you run</dd>
+          <dt>C</dt><dd>helmet: it closes over your face, and opens again</dd>
+          <dt>V</dt><dd>camera: near, middle, far, first person, cinematic</dd>
+          <dt>U + 7</dt><dd>the great fight: Deathgod against Skygod and Gravewind. Lose all your health and you lose</dd>
+          <dt>G</dt><dd>get into the car beside you, and out again: W A S D drive, Space is the handbrake</dd>
+          <dt>T</dt><dd>speed time: the world all but stops for a moment</dd>
+          <dt>X</dt><dd>draw or put away the golden blade</dd>
+          <dt>Space</dt><dd>jump (run first to jump further)</dd>
+          <dt>Right click or Tab</dt><dd>slow motion on or off</dd>
+          <dt>Mouse wheel</dt><dd>forward to slow the world more (up to 1000x), back for less</dd>
+          <dt>Shift + Tab</dt><dd>the wheel of events: point at one and left click (right click closes it)</dd>
+          <dt>Run into a wall</dt><dd>run up it to the roof</dd>
+          <dt>Hold Q</dt><dd>choose a power: push the mouse towards it, let go</dd>
+          <dt>Left click</dt><dd>throw what you hold, or use your power (punch, with none chosen)</dd>
+          <dt>Right click near a foe</dt><dd>punch and kick</dd>
+          <dt>E</dt><dd>lift a person (hold) or a goon; put down; stop or catch. Only Skygod lifts vehicles</dd>
+          <dt>M</dt><dd>sound on or off</dd>
+          <dt>F</dt><dd>Skygod flies: look where to go, Space climbs, Z drops; dive hard to slam down</dd>
+          <dt>Avatar</dt><dd>choose Deathgod or Skygod. C and X are Deathgod's alone; Skygod's slow motion stops at 50x and his speed at 1 km a second</dd>
+          <dt>Esc, P or O</dt><dd>pause: the big map, settings and controls</dd>
+        </dl>
+        <button id="back">Back</button>
+      </div>
+    </div>
+    <div id="pause" hidden>
+      <nav>
+        <strong>AVATARVERSE</strong>
+        <button data-tab="map">Map</button>
+        <button data-tab="avatar">Avatar</button>
+        <button data-tab="settings">Settings</button>
+        <button data-tab="controls">Controls</button>
+        <span></span>
+        <button id="respawn">Appear elsewhere</button>
+        <button id="resume">Resume (Esc)</button>
+        <button id="quit">Main menu</button>
+      </nav>
+      <section data-panel="map">
+        <canvas id="bigmap" aria-label="Map of the world"></canvas>
+        <aside>
+          <p id="here"></p>
+          <p id="there"></p>
+          <button id="travel" hidden>Travel there</button>
+          <button id="clear" hidden>Clear the mark</button>
+          <h2>Happening now</h2>
+          <ul id="happening"></ul>
+          <small>Click to mark a place · double-click to go there · drag to move · wheel to zoom</small>
+        </aside>
+      </section>
+      <section data-panel="avatar" hidden></section>
+      <section data-panel="settings" hidden></section>
+      <section data-panel="controls" hidden></section>
+    </div>
+  </body>
+</html>

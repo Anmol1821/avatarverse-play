@@ -1,0 +1,5 @@
+moves.glb is cut down from "Universal Animation Library"; the other .glb files from
+"Universal Base Characters". Both by Quaternius, CC0 1.0 Universal (public domain).
+https://quaternius.itch.io/universal-animation-library
+https://quaternius.itch.io/universal-base-characters
+https://creativecommons.org/publicdomain/zero/1.0/

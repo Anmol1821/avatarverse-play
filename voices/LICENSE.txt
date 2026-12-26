@@ -1,0 +1,16 @@
+Screams, downloaded 2026-12-26 from OpenGameArt.org.
+
+screams-women.ogg
+  "Female high-pitched scream SFX", https://opengameart.org/node/131040
+  CC0 (public domain). No attribution required.
+
+aargh0.ogg to aargh7.ogg
+  "Aargh! (male screams)", https://opengameart.org/content/aargh-male-screams
+  An adapted collection of three works:
+  0     "Helmut Scream" by creativeheroes, CC-BY 3.0
+        http://freesound.org/people/creativeheroes/sounds/84353/
+  1, 2  "Male_Thijs_loud_scream" by thanvannispen, CC-BY 3.0
+        http://freesound.org/people/thanvannispen/sounds/9432/
+  3-7   "human male scream multi" by JohnsonBrandEditing, CC0
+        http://freesound.org/people/JohnsonBrandEditing/sounds/173944/
+  CC-BY 3.0: http://creativecommons.org/licenses/by/3.0/
