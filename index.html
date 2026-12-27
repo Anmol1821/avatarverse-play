@@ -4,9 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Avatarverse</title>
-    <script type="module" crossorigin src="./assets/index-CXxm0YuJ.js"></script>
+    <script type="module" crossorigin src="./assets/index-C1FkLa-8.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-Dl_DZoUm.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-v5NUm4xr.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-CK9X0HMo.css">
   </head>
   <body>
     <canvas id="view"></canvas>
@@ -15,6 +15,8 @@
       <div id="talk"></div>
       <div id="aim" hidden></div>
       <p id="score"></p>
+      <div id="law" hidden><b aria-label="Wanted level"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></b><div id="life"><i></i></div></div>
+      <div id="ending" hidden><h1></h1><p></p></div>
       <canvas id="map" width="520" height="360" aria-label="Map of the streets around you"></canvas>
       <p id="place" role="status"></p>
       <div id="power">
@@ -100,6 +102,12 @@
             <option value="high">High (everything on)</option>
           </select>
         </label>
+        <label>Police and army chase
+          <select id="police">
+            <option value="on">On</option>
+            <option value="off">Off</option>
+          </select>
+        </label>
         <label>Less motion
           <select id="calm">
             <option value="off">Off</option>
@@ -130,7 +138,10 @@
           <dt>V</dt><dd>camera: near, middle, far, first person, cinematic</dd>
           <dt>U + 7</dt><dd>the great fight: Deathgod against Skygod and Gravewind. Lose all your health and you lose</dd>
           <dt>R (in the great fight)</dt><dd>hold to block; tap it just before a blow lands to parry. Right click hits them for double while they draw back</dd>
+          <dt>★ stars</dt><dd>hurt people, steal cars or break things and the police come. One star: they arrest you. Two: they shoot. Three: helicopter and roadblocks. Four: SWAT. Six: tanks and jets. Get out of sight until the stars stop blinking to lose them</dd>
           <dt>N</dt><dd>miniature view: the city like a model on a table</dd>
+          <dt>H, then right click</dt><dd>knock them up, go up after them, beat them in the air and hammer them into the ground. When somebody has little left, H finishes them in style</dd>
+          <dt>Z</dt><dd>dodge roll. Just as a blow comes (watch for the red flash) it is a perfect dodge: time slows and your next hit does double</dd>
           <dt>H, B, J</dt><dd>great moves: an uppercut that breaks a guard, a ground pound that bowls everyone over, and a grab and slam</dd>
           <dt>G</dt><dd>get into the car beside you, and out again: W A S D drive</dd>
           <dt>Space (driving)</dt><dd>handbrake: in a bend it breaks the back loose to drift. Keep W and the turn held to hold the drift, straighten to grip</dd>
