@@ -4,9 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Avatarverse</title>
-    <script type="module" crossorigin src="./assets/index-C1FkLa-8.js"></script>
+    <script type="module" crossorigin src="./assets/index-E-6tt9hl.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-Dl_DZoUm.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CK9X0HMo.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-Dk9eXCTA.css">
   </head>
   <body>
     <canvas id="view"></canvas>
@@ -15,6 +15,8 @@
       <div id="talk"></div>
       <div id="aim" hidden></div>
       <p id="score"></p>
+      <div id="rank" hidden><b></b><span><i></i></span></div>
+      <div id="levelup" hidden><h1></h1><p></p></div>
       <div id="law" hidden><b aria-label="Wanted level"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></b><div id="life"><i></i></div></div>
       <div id="ending" hidden><h1></h1><p></p></div>
       <canvas id="map" width="520" height="360" aria-label="Map of the streets around you"></canvas>
@@ -57,6 +59,8 @@
         <div class="heroes">
           <button data-hero="deathgod"><strong>Deathgod</strong>The speedster: super speed, slow motion, wall running, lightning, tornadoes</button>
           <button data-hero="skygod"><strong>Skygod</strong>The flying strongman: flight, super strength, heat vision, freeze breath, X-ray, super hearing, slow motion to 50x, speed to 1 km/s</button>
+          <button data-hero="lachak"><strong>Lachak</strong>The stretching wrestler: arms as long as the street, slingshot leaps, bouncing bullets, growing as tall as a house. 7 levels to fight your way up</button>
+          <button data-hero="mayavi"><strong>Mayavi</strong>The masked illusionist: copies that fight beside you, a ring blade, smoke, gales, and a shadow four storeys tall. 7 levels to fight your way up</button>
         </div>
         <button id="picked">Back</button>
       </div>
@@ -141,6 +145,8 @@
           <dt>★ stars</dt><dd>hurt people, steal cars or break things and the police come. One star: they arrest you. Two: they shoot. Three: helicopter and roadblocks. Four: SWAT. Six: tanks and jets. Get out of sight until the stars stop blinking to lose them</dd>
           <dt>N</dt><dd>miniature view: the city like a model on a table</dd>
           <dt>H, then right click</dt><dd>knock them up, go up after them, beat them in the air and hammer them into the ground. When somebody has little left, H finishes them in style</dd>
+          <dt>Lachak and Mayavi</dt><dd>start with one power and unlock seven. Every hit, every beaten enemy and every person saved counts. Hold Q to pick a power, E to use it</dd>
+          <dt>F, then W</dt><dd>Skygod flies where you look. Z in the air is a barrel roll</dd>
           <dt>Z</dt><dd>dodge roll. Just as a blow comes (watch for the red flash) it is a perfect dodge: time slows and your next hit does double</dd>
           <dt>H, B, J</dt><dd>great moves: an uppercut that breaks a guard, a ground pound that bowls everyone over, and a grab and slam</dd>
           <dt>G</dt><dd>get into the car beside you, and out again: W A S D drive</dd>
