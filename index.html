@@ -4,12 +4,16 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Avatarverse</title>
-    <script type="module" crossorigin src="./assets/index-E-6tt9hl.js"></script>
+    <script type="module" crossorigin src="./assets/index-jh_DSoBO.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-Dl_DZoUm.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-Dk9eXCTA.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-D-x2Sh1S.css">
   </head>
   <body>
     <canvas id="view"></canvas>
+    <!-- Straight over the picture, or they could not turn it inside out or darken it. -->
+    <div id="dusk"></div>
+    <canvas id="lines" hidden></canvas>
+    <div id="flash" hidden></div>
     <div id="hud">
       <div id="fade"></div>
       <div id="talk"></div>
@@ -34,8 +38,6 @@
       <div id="events-wheel" hidden></div>
       <div id="duel" hidden>
         <div><b>DEATHGOD</b><span><i id="duel-hero"></i></span></div>
-        <div><b>SKYGOD</b><span><i id="duel-strongman"></i></span></div>
-        <div><b>GRAVEWIND</b><span><i id="duel-speedster"></i></span></div>
         <p></p>
       </div>
       <div id="danger" hidden><span></span><i></i></div>
@@ -61,8 +63,25 @@
           <button data-hero="skygod"><strong>Skygod</strong>The flying strongman: flight, super strength, heat vision, freeze breath, X-ray, super hearing, slow motion to 50x, speed to 1 km/s</button>
           <button data-hero="lachak"><strong>Lachak</strong>The stretching wrestler: arms as long as the street, slingshot leaps, bouncing bullets, growing as tall as a house. 7 levels to fight your way up</button>
           <button data-hero="mayavi"><strong>Mayavi</strong>The masked illusionist: copies that fight beside you, a ring blade, smoke, gales, and a shadow four storeys tall. 7 levels to fight your way up</button>
+          <button data-hero="nidra"><strong>Nidra</strong>The dream weaver: puts whole gangs to sleep, turns them on each other, moths of light, a lotus as big as a house</button>
+          <button data-hero="damini"><strong>Damini</strong>The storm drummer: throws lightning, moves as lightning, and beats up a thunderstorm on her drums</button>
+          <button data-hero="dwaar"><strong>Dwaar</strong>The man of doors: walk out of a door anywhere you can see, drop enemies from the sky, and let the train through</button>
+          <button data-hero="grahan"><strong>Grahan</strong>The eclipse: flies, bends gravity, pulls everything into a black sun, and puts out the light</button>
+          <button data-hero="aranya"><strong>Aranya</strong>The old forest: roots, thorns, swinging vines, bark that stops bullets, and a banyan through the road</button>
+          <button data-hero="rann"><strong>Rann</strong>The war elephant: a charge nothing stands up to, a great mace, and three elephants of ember</button>
+          <button data-hero="ojasvi"><strong>Ojasvi</strong>The mighty healer: mends herself and others, throws pieces of the road, and ends it with one punch</button>
         </div>
         <button id="picked">Back</button>
+      </div>
+      <div id="fight" hidden>
+        <h2>Who do you want to fight?</h2>
+        <small></small>
+        <div class="heroes"></div>
+        <div class="go">
+          <button id="together">Fight</button>
+          <button id="in-turn">One after another</button>
+          <button id="everyone">Everyone, one after another</button>
+        </div>
       </div>
       <div id="settings" hidden>
         <label>Time of day
@@ -140,7 +159,7 @@
           <dt>0 or Ctrl + 0</dt><dd>light speed: keeps building the longer you run</dd>
           <dt>C</dt><dd>helmet: it closes over your face, and opens again</dd>
           <dt>V</dt><dd>camera: near, middle, far, first person, cinematic</dd>
-          <dt>U + 7</dt><dd>the great fight: Deathgod against Skygod and Gravewind. Lose all your health and you lose</dd>
+          <dt>U + 7</dt><dd>the great fight: stay as whoever you are, pick any heroes as your enemies, and fight them all together or one after another. U + 7 again gives up</dd>
           <dt>R (in the great fight)</dt><dd>hold to block; tap it just before a blow lands to parry. Right click hits them for double while they draw back</dd>
           <dt>★ stars</dt><dd>hurt people, steal cars or break things and the police come. One star: they arrest you. Two: they shoot. Three: helicopter and roadblocks. Four: SWAT. Six: tanks and jets. Get out of sight until the stars stop blinking to lose them</dd>
           <dt>N</dt><dd>miniature view: the city like a model on a table</dd>
@@ -175,6 +194,7 @@
         <strong>AVATARVERSE</strong>
         <button data-tab="map">Map</button>
         <button data-tab="avatar">Avatar</button>
+        <button data-tab="fight">Fight</button>
         <button data-tab="settings">Settings</button>
         <button data-tab="controls">Controls</button>
         <span></span>
@@ -195,6 +215,7 @@
         </aside>
       </section>
       <section data-panel="avatar" hidden></section>
+      <section data-panel="fight" hidden></section>
       <section data-panel="settings" hidden></section>
       <section data-panel="controls" hidden></section>
     </div>
