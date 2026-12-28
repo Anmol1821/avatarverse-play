@@ -4,9 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Avatarverse</title>
-    <script type="module" crossorigin src="./assets/index-BquhS_-i.js"></script>
+    <script type="module" crossorigin src="./assets/index-B3FboNPE.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-Dl_DZoUm.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-D-x2Sh1S.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-CxIHwIyK.css">
   </head>
   <body>
     <canvas id="view"></canvas>
@@ -14,10 +14,12 @@
     <div id="dusk"></div>
     <canvas id="lines" hidden></canvas>
     <div id="flash" hidden></div>
+    <div id="white" hidden></div>
     <div id="hud">
       <div id="fade"></div>
       <div id="talk"></div>
       <div id="aim" hidden></div>
+      <div id="call" hidden><b></b><p></p><small></small></div>
       <p id="score"></p>
       <div id="rank" hidden><b></b><span><i></i></span></div>
       <div id="levelup" hidden><h1></h1><p></p></div>
@@ -159,6 +161,11 @@
           <dt>0 or Ctrl + 0</dt><dd>light speed: keeps building the longer you run</dd>
           <dt>C</dt><dd>helmet: it closes over your face, and opens again</dd>
           <dt>V</dt><dd>camera: near, middle, far, first person, cinematic</dd>
+          <dt>0 9 8</dt><dd>one after another: immortal, whoever you are playing. The same again ends it</dd>
+          <dt>E, by a collector</dt><dd>a few people are gathering the forty proofs that this is a game: swap what you have read on the posters for what they have</dd>
+          <dt>E, at a poster board</dt><dd>note down its two or three proofs. There is one at every great place, marked 👁 on the big map</dd>
+          <dt>Y and N</dt><dd>when one of them has all forty and rings Skygod: answer, and say yes or no</dd>
+          <dt>E, near a missile</dt><dd>catch it, or bullets, out of the air: easy in slow motion. E again throws it</dd>
           <dt>U + 7</dt><dd>the great fight: stay as whoever you are, pick any heroes as your enemies, and fight them all together or one after another. U + 7 again gives up</dd>
           <dt>R (in the great fight)</dt><dd>hold to block; tap it just before a blow lands to parry. Right click hits them for double while they draw back</dd>
           <dt>★ stars</dt><dd>hurt people, steal cars or break things and the police come. One star: they arrest you. Two: they shoot. Three: helicopter and roadblocks. Four: SWAT. Six: tanks and jets. Get out of sight until the stars stop blinking to lose them</dd>
@@ -172,7 +179,7 @@
           <dt>Space (driving)</dt><dd>handbrake: in a bend it breaks the back loose to drift. Keep W and the turn held to hold the drift, straighten to grip</dd>
           <dt>T</dt><dd>speed time: the world all but stops for a moment</dd>
           <dt>X</dt><dd>draw or put away the golden blade</dd>
-          <dt>Space</dt><dd>jump (run first to jump further)</dd>
+          <dt>Space</dt><dd>jump (run first to jump further). Lachak winds up his legs: tap for a leap, hold to clear a tower</dd>
           <dt>Right click or Tab</dt><dd>slow motion on or off</dd>
           <dt>Mouse wheel</dt><dd>forward to slow the world more (up to 1000x), back for less</dd>
           <dt>Shift + Tab</dt><dd>the wheel of events: point at one and left click (right click closes it)</dd>
