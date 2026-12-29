@@ -4,3 +4,4 @@ weathered_brown_planks, roof_09, roof_slates_03, asphalt_02, concrete_pavement, 
 sparse_grass, bark_brown_02, concrete_wall_003 (1K JPG: colour, normal, ambient/roughness/metal),
 and the skies kloofendal_48d_partly_cloudy_puresky (day), belfast_sunset_puresky (sunset),
 overcast_soil_puresky (overcast), qwantani_night_puresky (night), 2K HDR.
+alpine_rock and alpine_snow are this game's own, worked out by tools/bake_alpine.py.
