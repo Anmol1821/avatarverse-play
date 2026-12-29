@@ -1,0 +1,7 @@
+The idols and statues in this folder were carved for this game by its own scripts (scripts/idol_kit.py and
+scripts/blender_idols.py). They are our own work, not scans or copies of any idol or statue.
+
+The human bodies under them were shaped with MakeHuman's base mesh and targets, through the MPFB add-on for Blender.
+What is made with those assets is CC0 1.0 Universal (public domain).
+https://static.makehumancommunity.org
+https://creativecommons.org/publicdomain/zero/1.0/
